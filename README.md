@@ -71,6 +71,40 @@ Social Connect is a Django-based social networking app where users can register,
 - Admins can review users, posts, comments, and notifications.
 - The admin interface includes counts, recent activity, filters, search, and inline related data.
 
+## Screenshots
+
+Add screenshots for the actual app surfaces below. Keep each image framed to show the page chrome and the main interaction area.
+
+- `Landing / Home` - `/` - `network/templates/network/index.html`
+  - `Screenshot placeholder`
+- `Register` - `/register` - `network/templates/network/register.html`
+  - `Screenshot placeholder`
+- `Login` - `/login` - `network/templates/network/login.html`
+  - `Screenshot placeholder`
+- `All Posts feed` - `/all-posts/1` - `network/templates/network/all_posts.html`
+  - `Screenshot placeholder`
+- `Following feed` - `/following` or `/following/1` - `network/templates/network/all_posts.html`
+  - `Screenshot placeholder`
+- `New Post` - `/new-post` - `network/templates/network/new_post.html`
+  - `Screenshot placeholder`
+- `Individual Post` - `/post/<post_id>` - `network/templates/network/individual_post.html`
+  - `Screenshot placeholder`
+- `Edit Post` - `/edit-post/<post_id>` - `network/templates/network/edit_post.html`
+  - `Screenshot placeholder`
+- `Profile` - `/user-profile/<user_id>` - `network/templates/network/user_profile.html`
+  - `Screenshot placeholder`
+- `Notifications` - `/notifications` - `network/templates/network/notifications.html`
+  - `Screenshot placeholder`
+- `Admin` - `/admin/` - Django admin with the custom `network/admin.py` configuration
+  - `Screenshot placeholder`
+
+Capture notes:
+
+- Use one screenshot per interface unless a second state adds real value, such as an empty feed, unread notifications, or an owned profile with edit controls.
+- For the profile screen, capture the current user view if you want to show edit affordances, or another user’s profile if you want to show the follow button.
+- For the individual post screen, include the comments area if possible because it is part of the core interaction flow.
+- For admin, capture the dashboard or a representative model list view if you document operator workflows.
+
 ## Tech Stack
 
 - Python
@@ -108,7 +142,7 @@ source .venv/bin/activate
 On Windows:
 
 ```bash
-.venv\Scripts\activate
+.venv\\Scripts\\activate
 ```
 
 ### 3. Install dependencies
